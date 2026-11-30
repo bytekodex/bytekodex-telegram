@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field.
 
+## 1.0.1
+
+- ⬆️ Updated go-telegram/bot to 1.31.0.
+
 ## 1.0.0
 
 - 🎉 **The first release.** Send [@bytekodex_bot](https://t.me/bytekodex_bot) Java, Kotlin, or Groovy, press Compile, and get one picture per class: methods, the constant pool, locals, the stack map, and how many opcodes it all took. A message that is just a JDK class name, like `java.lang.String`, shows the bytecode the JDK ships.
