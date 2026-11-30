@@ -4,6 +4,8 @@ The “Release” workflow takes the notes for a version from its section here, 
 
 ## 1.0.1
 
+- 🟢 **Groovy 6.0.1** replaces 6.0.0 and stays the default. Groovy 5.1 moves to 5.1.4.
+- ☕ **Newer JDK builds.** JDK 8, 11, 17, 21, 25, and 27 move to their newest builds, and JDK 28 to early access build 26.
 - ⬆️ Updated go-telegram/bot to 1.31.0 and the docker CLI to 29.10.1.
 
 ## 1.0.0
