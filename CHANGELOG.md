@@ -4,7 +4,7 @@ The “Release” workflow takes the notes for a version from its section here, 
 
 ## 1.0.1
 
-- ⬆️ Updated go-telegram/bot to 1.31.0.
+- ⬆️ Updated go-telegram/bot to 1.31.0 and the docker CLI to 29.10.1.
 
 ## 1.0.0
 

@@ -34,7 +34,7 @@ RUN CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/toolchainctl ./cmd
 
 # --- the docker CLI, from Docker's own minimal client-only image rather than a hand-verified
 # tarball: it is pulled the same way every FROM in this project already trusts its base image ---
-FROM docker:29.10.0-cli AS dockercli
+FROM docker:29.10.1-cli AS dockercli
 
 # --- runtime ---
 FROM debian:trixie-20261123-slim
