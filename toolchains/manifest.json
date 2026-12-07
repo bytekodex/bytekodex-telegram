@@ -71,7 +71,8 @@
       { "version": "2.1.21", "jvm_target_max": "23", "jdk": 21, "coroutines": "1.10.2" },
       { "version": "2.2.21", "jvm_target_max": "24", "jdk": 25, "coroutines": "1.11.0" },
       { "version": "2.3.21", "jvm_target_max": "25", "jdk": 25, "coroutines": "1.11.0" },
-      { "version": "2.4.21", "jvm_target_max": "26", "jdk": 25, "default": true, "coroutines": "1.11.0" }
+      { "version": "2.4.21", "jvm_target_max": "26", "jdk": 25, "coroutines": "1.11.0" },
+      { "version": "2.5.0", "jvm_target_max": "28", "jdk": 27, "default": true, "coroutines": "1.11.0" }
     ]
   },
   "groovy": {

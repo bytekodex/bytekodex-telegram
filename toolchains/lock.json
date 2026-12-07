@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:45:51Z",
+  "generated_at": "2026-12-07T16:47:05Z",
   "jdk": [
     {
       "major": 7,
@@ -798,12 +798,31 @@
       "sha256": "7cc140e76daf416a0424a5557f99afd7ca89ebd463ea1101261e3e01c33e75cd",
       "jvm_target_max": "26",
       "jdk": 25,
-      "default": true,
       "deps": [
         {
           "name": "kotlin-stdlib.jar",
           "url": "https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.4.21/kotlin-stdlib-2.4.21.jar",
           "sha256": "bd8250210584cb659847dce9cda660f8e9906e5def7fbebcea93dc6dcb6a88a3"
+        },
+        {
+          "name": "kotlinx-coroutines-core-jvm.jar",
+          "url": "https://repo1.maven.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.11.0/kotlinx-coroutines-core-jvm-1.11.0.jar",
+          "sha256": "d1d75aa01dffbb4d1c520e67e4c4e7f5f6174718e7cb4632412503f2f0e604fa"
+        }
+      ]
+    },
+    {
+      "version": "2.5.0",
+      "url": "https://github.com/JetBrains/kotlin/releases/download/v2.5.0/kotlin-compiler-2.5.0.zip",
+      "sha256": "eed3e0c994d7588d27f74e80c5623a97118006d78ed2c5bb756af97903815a27",
+      "jvm_target_max": "28",
+      "jdk": 27,
+      "default": true,
+      "deps": [
+        {
+          "name": "kotlin-stdlib.jar",
+          "url": "https://repo1.maven.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.5.0/kotlin-stdlib-2.5.0.jar",
+          "sha256": "6163cdd7e635d01bf9f0329f9b4e7f67bb46454497c235e82d129fee470183a7"
         },
         {
           "name": "kotlinx-coroutines-core-jvm.jar",

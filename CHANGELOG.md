@@ -2,8 +2,9 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field.
 
-## 1.0.2
+## 1.1.0
 
+- 🟣 **Kotlin 2.5.0** joins and is the new default. It runs on JDK 27 and emits bytecode up to Java 28.
 - ⬆️ Updated the platform to 1.0.2, Rust to 1.100.1, and go-telegram/bot to 1.31.1.
 
 ## 1.0.1
