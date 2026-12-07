@@ -4,4 +4,4 @@ go 1.26
 
 toolchain go1.27.4
 
-require github.com/go-telegram/bot v1.31.0
+require github.com/go-telegram/bot v1.31.1
