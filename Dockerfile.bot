@@ -11,7 +11,7 @@
 
 # --- the platform's C ABI, linked statically so the runtime image needs no .so alongside it ---
 # The Rust version follows the platform's rust-toolchain.toml, so rustup has nothing to download.
-FROM rust:1.100.0-slim-trixie AS platform
+FROM rust:1.100.1-slim-trixie AS platform
 WORKDIR /src
 COPY platform/ .
 RUN cargo build --release --locked -p bk-ffi

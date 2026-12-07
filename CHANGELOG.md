@@ -4,7 +4,7 @@ The “Release” workflow takes the notes for a version from its section here, 
 
 ## 1.0.2
 
-- ⬆️ Updated go-telegram/bot to 1.31.1.
+- ⬆️ Updated the platform to 1.0.2, Rust to 1.100.1, and go-telegram/bot to 1.31.1.
 
 ## 1.0.1
 
