@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field.
 
+## 1.1.1
+
+- ⬆️ Updated Go to 1.27.5, go-telegram/bot to 1.32.0, and the docker CLI to 29.10.2.
+
 ## 1.1.0
 
 - 🟣 **Kotlin 2.5.0** joins and is the new default. It runs on JDK 27 and emits bytecode up to Java 28.
