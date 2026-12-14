@@ -17,7 +17,7 @@ COPY platform/ .
 RUN cargo build --release --locked -p bk-ffi
 
 # --- the bot binary, cgo against libbytekodex.a ---
-FROM golang:1.27.4-trixie AS gobuild
+FROM golang:1.27.5-trixie AS gobuild
 ARG VERSION=dev
 WORKDIR /src
 COPY telegram/go.mod telegram/go.sum ./
