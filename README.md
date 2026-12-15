@@ -18,22 +18,6 @@
 
 ## In the chat
 
-### Videos
-
-#### Paste, press Compile
-
-<p align="center"><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/java.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/videos/java.webp" width="760" alt="The bot’s answer to a sealed interface switch: the keyboard with the language, version, and target, then one picture of bytecode per class"></a>
-  <br><sub>Paste a Java snippet: the bot guesses the language, offers sensible defaults, and draws one picture per class.</sub>
-  <br><br><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/java.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/buttons/watch-en.png" height="40" alt="Watch the video"></a></p>
-
-#### One method, two compilers
-
-<p align="center"><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/compare.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/videos/compare.webp" width="760" alt="The same string concatenation compiled by JDK 8 and JDK 25: a StringBuilder chain, then a single invokedynamic"></a>
-  <br><sub>The same line on JDK 8 and JDK 25: a chain of StringBuilder calls becomes one invokedynamic to makeConcatWithConstants.</sub>
-  <br><br><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/compare.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/buttons/watch-en.png" height="40" alt="Watch the video"></a></p>
-
-### A short clip
-
 <p align="center"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/clips/class.gif" width="760" alt="A JDK class name typed into the chat, and the bytecode the JDK ships for it">
   <br><sub>Type a JDK class name, and see the bytecode the JDK ships: no compiler involved</sub></p>
 

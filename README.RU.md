@@ -18,22 +18,6 @@
 
 ## В чате
 
-### Видео
-
-#### Вставили, нажали Compile
-
-<p align="center"><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/java.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/videos/java.webp" width="760" alt="Ответ бота на switch по sealed-интерфейсу: клавиатура с языком, версией и таргетом, затем по картинке байткода на класс"></a>
-  <br><sub>Вставьте кусок кода на Java: бот угадает язык, предложит разумные настройки и нарисует по картинке на каждый класс.</sub>
-  <br><br><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/java.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/buttons/watch-ru.png" height="40" alt="Смотреть видео"></a></p>
-
-#### Один метод, два компилятора
-
-<p align="center"><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/compare.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/videos/compare.webp" width="760" alt="Одна и та же конкатенация строк, скомпилированная JDK 8 и JDK 25: цепочка StringBuilder, затем один invokedynamic"></a>
-  <br><sub>Одна и та же строка на JDK 8 и JDK 25: цепочка вызовов StringBuilder превращается в один invokedynamic к makeConcatWithConstants.</sub>
-  <br><br><a href="https://github.com/bytekodex/bytekodex-telegram/blob/master/media/videos/compare.mp4"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/buttons/watch-ru.png" height="40" alt="Смотреть видео"></a></p>
-
-### Короткий ролик
-
 <p align="center"><img src="https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/clips/class.gif" width="760" alt="Имя класса JDK, набранное в чате, и байткод, который JDK для него поставляет">
   <br><sub>Наберите имя класса JDK и посмотрите байткод, который поставляет сам JDK, без всякого компилятора</sub></p>
 
