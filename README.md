@@ -100,4 +100,4 @@ The bot is Go on top of [Bytekodex Platform](https://github.com/bytekodex/byteko
 - **[Allay](https://github.com/allay-ai/minecraft)** – an AI helper in Minecraft’s chat.
 - **[WorldAPI](https://github.com/MairwunNx/minecraft-worldapi)** – a Minecraft server on HTTP, for sites, bots, and AI agents.
 
-> 🫡 Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.
+> Made by Pavel Erokhin (Павел Ерохин), aka mairwunnx.

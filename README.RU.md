@@ -100,4 +100,4 @@ suspend fun greet(name: String): String {
 - **[Allay](https://github.com/allay-ai/minecraft)** — ИИ-помощник в чате Minecraft.
 - **[WorldAPI](https://github.com/MairwunNx/minecraft-worldapi)** — сервер Minecraft по HTTP, для сайтов, ботов и ИИ-агентов.
 
-> 🫡 Сделал Павел Ерохин (Pavel Erokhin), aka mairwunnx.
+> Сделал Павел Ерохин (Pavel Erokhin), aka mairwunnx.
