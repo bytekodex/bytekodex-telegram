@@ -104,5 +104,5 @@ func compileSummary(language detect.Language, release toolchain.Release, target 
 		fields = append(fields, field{"Not shown", fmt.Sprint(skipped)})
 	}
 
-	return fmt.Sprintf("%sBytecode decompiled in %s%s", success, bold(result.Took.Round(time.Millisecond).String()), bullets(fields))
+	return fmt.Sprintf("%sCompiled in %s%s", success, bold(result.Took.Round(time.Millisecond).String()), bullets(fields))
 }

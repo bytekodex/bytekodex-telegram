@@ -92,7 +92,7 @@ func (h *Handler) code(ctx context.Context, b *bot.Bot, update *models.Update) {
 	}
 	limit := h.MaxSourceBytes
 	if limit > 0 && len(code) > limit {
-		h.send(ctx, b, message.Chat.ID, fail+fmt.Sprintf("That is %s of source; I top out at %s.",
+		h.send(ctx, b, message.Chat.ID, fail+fmt.Sprintf("That is %s of source. The limit is %s.",
 			bold(fmt.Sprintf("%d KiB", len(code)>>10)), bold(fmt.Sprintf("%d KiB", limit>>10))))
 		return
 	}
@@ -127,7 +127,7 @@ func (h *Handler) callback(ctx context.Context, b *bot.Bot, update *models.Updat
 	chatID := query.Message.Message.Chat.ID
 	s := h.Sessions.Get(chatID)
 	if s == nil {
-		h.answer(ctx, b, query.ID, "That snippet has expired — send it again.")
+		h.answer(ctx, b, query.ID, "That snippet has expired. Send it again.")
 		return
 	}
 
@@ -165,7 +165,7 @@ func (h *Handler) callback(ctx context.Context, b *bot.Bot, update *models.Updat
 
 	case ui.ActionCancel:
 		h.Sessions.Delete(chatID)
-		h.edit(ctx, b, chatID, s.MessageID, "Dropped.", nil)
+		h.edit(ctx, b, chatID, s.MessageID, "Discarded.", nil)
 	}
 }
 
@@ -506,9 +506,9 @@ func (h *Handler) answer(ctx context.Context, b *bot.Bot, queryID, text string) 
 }
 
 // diagnosticCaption labels the rendered dump. It deliberately does not repeat the chat message's
-// own summary ("The compiler was not happy.") — that sentence belongs above the keyboard, and a
+// own summary ("The compiler reported errors.") — that sentence belongs above the keyboard, and a
 // second copy of it under the image would say nothing the filename does not already imply.
-const diagnosticCaption = "Compiler diagnostic details dump"
+const diagnosticCaption = "Compiler output"
 
 // reportCompileFailure shows the compiler's own words twice, in two different ways: as a screenshot
 // (the renderer's dump reads a caret and a line number better than plain text ever could) and,
@@ -560,7 +560,7 @@ func compileMessage(err error) (summary, output string) {
 		if failed.Output == "" {
 			return fail + "The compiler produced neither classes nor a message.", ""
 		}
-		return fail + "The compiler was not happy.", failed.Output
+		return fail + "The compiler reported errors.", failed.Output
 	default:
 		return fail + "Something went wrong while compiling.", ""
 	}

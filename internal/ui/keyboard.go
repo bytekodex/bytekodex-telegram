@@ -121,14 +121,14 @@ func ViewByID(id string) (render.View, bool) {
 // happened; nothing here re-detects anything after the first message.
 func Caption(catalog *toolchain.Catalog, s *session.Session) string {
 	if s.Language == detect.Unknown {
-		return "I could not tell what language this is — pick one below."
+		return "I could not tell what language this is. Pick one below."
 	}
 
 	var b strings.Builder
 	if s.Detected.Confident {
 		fmt.Fprintf(&b, "🔮 Looks like %s.", s.Language.Display())
 	} else {
-		fmt.Fprintf(&b, "🔮 Might be %s — change it if I got that wrong.", s.Language.Display())
+		fmt.Fprintf(&b, "🔮 Might be %s. Change it if I got that wrong.", s.Language.Display())
 	}
 	if line := descriptorLine(catalog, s); line != "" {
 		fmt.Fprintf(&b, "\n\nWill compile with %s", line)
@@ -313,7 +313,7 @@ func viewPanel(s *session.Session) *models.InlineKeyboardMarkup {
 			mark = "on"
 		}
 		rows = append(rows, []models.InlineKeyboardButton{
-			{Text: fmt.Sprintf("%s — %s", view.Label, mark), CallbackData: Encode(ActionToggleView, view.ID)},
+			{Text: fmt.Sprintf("%s: %s", view.Label, mark), CallbackData: Encode(ActionToggleView, view.ID)},
 		})
 	}
 	return withBack(rows)
