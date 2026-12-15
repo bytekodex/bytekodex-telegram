@@ -1,20 +1,20 @@
-# 🔬 Bytekodex
-
-![Bytekodex: your code, as bytecode, right in Telegram](https://raw.githubusercontent.com/bytekodex/bytekodex-telegram/master/media/hero.webp)
+# Bytekodex
 
 <p align="center">
-  <a href="https://t.me/bytekodex_bot"><img alt="Telegram: @bytekodex_bot" src="https://img.shields.io/badge/Telegram-@bytekodex__bot-26A5E4?logo=telegram&logoColor=white"></a>
   <a href="https://github.com/bytekodex/bytekodex-telegram/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/bytekodex/bytekodex-telegram?label=release"></a>
-  <img alt="Java 7–28" src="https://img.shields.io/badge/Java-7–28-E76F00?logo=openjdk&logoColor=white">
-  <img alt="Kotlin 1.2–2.4" src="https://img.shields.io/badge/Kotlin-1.2–2.4-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="Groovy 2.4–6.0" src="https://img.shields.io/badge/Groovy-2.4–6.0-4298B8?logo=apachegroovy&logoColor=white">
   <a href="https://github.com/bytekodex/bytekodex-telegram/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/bytekodex/bytekodex-telegram/ci.yml?branch=master&label=ci"></a>
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/bytekodex/bytekodex-telegram"></a>
 </p>
 
-🔬 **Bytekodex** shows you what your code turns into. Send Java, Kotlin, or Groovy to [@bytekodex_bot](https://t.me/bytekodex_bot) in Telegram, press Compile, and get the bytecode back as a picture: every method with its opcodes, the constant pool, locals, and the stack map, colored and laid out to read.
+**Bytekodex** shows you what your code turns into. Send Java, Kotlin, or Groovy to [@bytekodex_bot](https://t.me/bytekodex_bot) in Telegram, press Compile, and get the bytecode back as a picture: every method with its opcodes, the constant pool, locals, and the stack map, colored and laid out to read.
 
 [Русская версия](README.RU.md)
+
+## Get started
+
+1. Open [@bytekodex_bot](https://t.me/bytekodex_bot) in Telegram.
+2. Send it Java, Kotlin, or Groovy code, or a JDK class name like `java.lang.String`.
+3. Press **🔨 Compile**.
 
 ## In the chat
 
@@ -39,20 +39,14 @@
 
 ## What you get
 
-- ☕ **Every Java from 7 to 28.** Each release is here, not just the long-term ones: a non-LTS release is exactly where a feature first appeared. JDK 28 comes with preview features on.
-- 🟣 **Kotlin from 1.2 to 2.4** and 🟢 **Groovy from 2.4 to 6.0,** one compiler per minor release, with kotlinx-coroutines on the classpath.
-- 🎯 **Any bytecode target.** Pick the compiler and the class file version it emits: Kotlin 2.4 for Java 8, javac 25 with `--release 11`.
-- 👁 **What you want to see.** Methods always, and with a tap the constant pool, local variables, the stack map, line numbers, and attributes.
-- 📚 **The JDK’s own classes.** Send just a name like `java.util.HashMap`, and get the bytecode the JDK ships, for any version.
-- 🧠 **No questions first.** The bot guesses the language, and every button starts at a sensible default. One message of buttons rewrites itself as you press them.
-- 🖼️ **Sharp pictures.** Pages arrive as files, not photos, so Telegram never blurs small glyphs into JPEG.
-- 🔒 **Your code runs nowhere it shouldn’t.** Each compilation happens in a throwaway container with no network, a read-only root, and caps on memory, processes, and time.
-
-## Get started
-
-1. Open [@bytekodex_bot](https://t.me/bytekodex_bot) in Telegram.
-2. Send it Java, Kotlin, or Groovy code, or a JDK class name like `java.lang.String`.
-3. Press **🔨 Compile**.
+- **Every Java from 7 to 28.** Each release is here, not just the long-term ones: a non-LTS release is exactly where a feature first appeared. JDK 28 comes with preview features on.
+- **Kotlin from 1.2 to 2.4** and **Groovy from 2.4 to 6.0,** one compiler per minor release, with kotlinx-coroutines on the classpath.
+- **Any bytecode target.** Pick the compiler and the class file version it emits: Kotlin 2.4 for Java 8, javac 25 with `--release 11`.
+- **Choose what to show.** Methods always, and with a tap the constant pool, local variables, the stack map, line numbers, and attributes.
+- **The JDK’s own classes.** Send just a name like `java.util.HashMap`, and get the bytecode the JDK ships, for any version.
+- **No setup.** The bot guesses the language, and every button starts at a sensible default. One message of buttons rewrites itself as you press them.
+- **Pages as files.** Pages arrive as files, not photos, so Telegram never blurs small glyphs into JPEG.
+- **Isolated compilation.** Each compilation happens in a throwaway container with no network, a read-only root, and caps on memory, processes, and time.
 
 ## Examples
 
