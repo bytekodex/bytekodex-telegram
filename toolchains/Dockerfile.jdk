@@ -14,7 +14,7 @@
 #     --build-arg URL_AMD64=... --build-arg SHA256_AMD64=... \
 #     --build-arg URL_ARM64=... --build-arg SHA256_ARM64=... .
 
-ARG BASE=debian:trixie-20261123-slim
+ARG BASE=debian:trixie-20261218-slim
 
 FROM ${BASE} AS download
 ARG TARGETARCH
