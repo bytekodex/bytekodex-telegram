@@ -2,6 +2,10 @@
 
 The “Release” workflow takes the notes for a version from its section here, unless you type them into its `changelog` field.
 
+## 1.1.3
+
+- ⬆️ Updated go-telegram/bot to 1.33.0.
+
 ## 1.1.2
 
 - ⬆️ Updated the Debian base image to trixie-20261218.
