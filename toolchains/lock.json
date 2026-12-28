@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:49:03Z",
+  "generated_at": "2026-12-28T14:00:54Z",
   "jdk": [
     {
       "major": 7,
@@ -869,16 +869,16 @@
       "jdk": 25
     },
     {
-      "version": "5.1.4",
-      "url": "https://archive.apache.org/dist/groovy/5.1.4/distribution/apache-groovy-binary-5.1.4.zip",
-      "sha256": "cce3a44a70f03990c97ef964cf4f5b6b7310e328f88ba83006544121723e756d",
+      "version": "5.1.5",
+      "url": "https://archive.apache.org/dist/groovy/5.1.5/distribution/apache-groovy-binary-5.1.5.zip",
+      "sha256": "1796d43a3240a577ee816b1d5f637fc9f8de74b597e3639daba4ae3f9651f855",
       "jvm_target_max": "25",
       "jdk": 25
     },
     {
-      "version": "6.0.1",
-      "url": "https://archive.apache.org/dist/groovy/6.0.1/distribution/apache-groovy-binary-6.0.1.zip",
-      "sha256": "aa04f3eded7761171c2d4260d352bd72ce742b2b6aa3284e5d531e5355ede881",
+      "version": "6.0.2",
+      "url": "https://archive.apache.org/dist/groovy/6.0.2/distribution/apache-groovy-binary-6.0.2.zip",
+      "sha256": "b8556abcdd2b9b397b0ae66ca60a9d6ef4ff8002b62dce4d6083964f29005ad2",
       "jvm_target_max": "27",
       "jdk": 27,
       "default": true

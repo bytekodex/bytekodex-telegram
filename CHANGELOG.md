@@ -4,6 +4,7 @@ The “Release” workflow takes the notes for a version from its section here, 
 
 ## 1.1.3
 
+- 🟢 **Groovy 6.0.2** replaces 6.0.1 and stays the default. Groovy 5.1 moves to 5.1.5.
 - ⬆️ Updated go-telegram/bot to 1.33.0.
 
 ## 1.1.2
